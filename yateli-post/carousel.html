@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--orange:#E06D0E;--navy:#1F2747;--ink:#0a0a0a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#888;font-family:'Red Hat Display',sans-serif}
+  .slide{position:relative;width:1080px;height:1440px;overflow:hidden;background:#ececea;margin-bottom:20px}
+  /* crumpled-paper texture */
+  .paper{position:absolute;inset:0;filter:url(#paper);opacity:.6;mix-blend-mode:multiply}
+  .halftone{position:absolute}
+  .logo{position:absolute;top:88px;left:108px;height:112px}
+  .arrow{position:absolute;top:100px;right:108px;width:172px}
+  .bookmark{position:absolute;right:108px;top:1015px;width:166px}
+  .tag{position:absolute;bottom:100px;font-weight:700;font-size:38px;color:var(--ink);letter-spacing:.3px}
+  .tag.l{left:108px}.tag.r{right:94px}
+  .head{position:absolute;z-index:2}
+  .head .k{font-weight:700;color:var(--ink);font-size:150px;line-height:.86;letter-spacing:-2px;position:relative;z-index:2}
+  .head .hl{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:150px;
+    line-height:.86;letter-spacing:-2px;padding:18px 8px 30px 8px;margin-top:-22px;position:relative;z-index:1}
+  .body{position:absolute;font-size:40px;line-height:1.3;color:#2b2b2b;font-weight:400}
+  .cta .k,.cta .hl{font-size:112px;line-height:.9;letter-spacing:-1px}
+  .cta .hl{padding:6px 10px 14px 6px;margin-top:0;line-height:.92}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.005" numOctaves="6" seed="7" result="n"/>
+    <feDiffuseLighting in="n" lighting-color="#fff" surfaceScale="6" result="l">
+      <feDistantLight azimuth="45" elevation="58"/>
+    </feDiffuseLighting>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <symbol id="arrow" viewBox="0 0 172 146"><path d="M0 73H160M96 6l67 67-67 67" fill="none" stroke="#0a0a0a" stroke-width="15" stroke-linejoin="miter"/></symbol>
+  <symbol id="bm" viewBox="0 0 166 200"><path d="M7 7H159V190L83 130 7 190Z" fill="none" stroke="#0a0a0a" stroke-width="14"/></symbol>
+</svg>
+
+<!-- 1. Cover -->
+<section class="slide" data-ht='[["navy","br"]]'>
+  <div class="paper"></div>
+  <img class="logo" src="logo-black.png">
+  <svg class="arrow" viewBox="0 0 172 146"><use href="#arrow"/></svg>
+  <div class="head" style="left:108px;top:385px">
+    <div class="k">Mambo 4 ya<br>kujua kabla<br>ya kukodi</div>
+    <div class="hl" style="padding-right:22px">gari lako</div>
+  </div>
+  <div class="tag l">Tuko Nawe Kila Hatua</div>
+</section>
+
+<!-- 2. Mahitaji -->
+<section class="slide" data-ht='[["navy","r"],["orange","bl"]]'>
+  <div class="paper"></div>
+  <img class="logo" src="logo-black.png">
+  <svg class="arrow" viewBox="0 0 172 146"><use href="#arrow"/></svg>
+  <div class="head" style="left:108px;top:385px">
+    <div class="k">Jua</div>
+    <div class="hl">Mahitaji<br>yako</div>
+  </div>
+  <div class="body" style="left:330px;top:925px;width:650px">Chagua gari linaloendana na idadi ya abiria, aina ya safari na mahali unapoelekea. Huna uhakika uchague lipi? Tuulize, tutakushauri.</div>
+  <div class="tag r">Tuko Nawe Kila Hatua</div>
+</section>
+
+<!-- 3. Umbali -->
+<section class="slide" data-ht='[["navy","l"],["orange","br"]]'>
+  <div class="paper"></div>
+  <img class="logo" src="logo-black.png">
+  <svg class="arrow" viewBox="0 0 172 146"><use href="#arrow"/></svg>
+  <div class="head" style="left:225px;top:385px">
+    <div class="k">Umbali</div>
+    <div class="hl">wa Safari</div>
+  </div>
+  <div class="body" style="left:225px;top:885px;width:620px">Ukijua umbali wa safari yako, utapanga bajeti vizuri na kupata bei sahihi. Taja pia vituo vyako: wapi utachukuliwa na wapi safari itaishia.</div>
+  <div class="tag l">Tuko Nawe Kila Hatua</div>
+</section>
+
+<!-- 4. Muda -->
+<section class="slide" data-ht='[["navy","r"],["orange","bl"]]'>
+  <div class="paper"></div>
+  <img class="logo" src="logo-black.png">
+  <svg class="arrow" viewBox="0 0 172 146"><use href="#arrow"/></svg>
+  <div class="head" style="left:108px;top:385px">
+    <div class="k">Muda</div>
+    <div class="hl">wa Safari</div>
+  </div>
+  <div class="body" style="left:282px;top:920px;width:600px">Panga siku na saa ya kuanza safari, na idadi ya siku utakazohitaji gari. Kwa safari ndefu, tutakueleza mapema siku ngapi tutakuwa barabarani.</div>
+  <div class="tag r">Tuko Nawe Kila Hatua</div>
+</section>
+
+<!-- 5. Huduma -->
+<section class="slide" data-ht='[["navy","l"],["orange","br"]]'>
+  <div class="paper"></div>
+  <img class="logo" src="logo-black.png">
+  <svg class="arrow" viewBox="0 0 172 146"><use href="#arrow"/></svg>
+  <div class="head" style="left:205px;top:385px">
+    <div class="k">Gari lina</div>
+    <div class="hl">huduma<br>gani?</div>
+  </div>
+  <div class="body" style="left:225px;top:925px;width:620px">Hakikisha gari lina vitu muhimu kwa safari yako: friji, sehemu za kuchaji simu, kiyoyozi (AC), muziki mzuri na WiFi (si lazima).</div>
+  <div class="tag l">Tuko Nawe Kila Hatua</div>
+</section>
+
+<!-- 6. CTA -->
+<section class="slide" data-ht='[["navy","bl"]]'>
+  <div class="paper"></div>
+  <img class="logo" src="logo-black.png">
+  <div class="head cta" style="left:108px;top:425px;width:880px">
+    <div class="k">Tuko nawe kila<br>hatua ya safari<br>yako.</div>
+    <div style="margin-top:-4px;display:flex;flex-direction:column;align-items:flex-start"><span class="hl">Save post hii</span><span class="hl" style="margin-top:-2px">ili uisome</span><span class="hl" style="margin-top:-2px">baadaye</span></div>
+  </div>
+  <svg class="bookmark" viewBox="0 0 166 200"><use href="#bm"/></svg>
+  <div class="tag r">Tuko Nawe Kila Hatua</div>
+</section>
+
+<script>
+// Halftone dot clusters: dots shrink with distance from an anchor on the slide edge.
+const C={navy:'#1F2747',orange:'#E06D0E'};
+const spots={ // [left, top, w, h, anchorX, anchorY, radius] within the slide
+  br:[600,950,480,490,1080,1440,470], bl:[0,950,480,490,0,1440,470],
+  r:[840,270,240,520,1080,530,250], l:[0,270,240,520,0,530,250]};
+document.querySelectorAll('.slide').forEach(s=>{
+  JSON.parse(s.dataset.ht).forEach(([col,pos])=>{
+    const [x,y,w,h,ax,ay,R]=spots[pos];
+    const c=document.createElement('canvas');c.className='halftone';
+    c.width=w*2;c.height=h*2;Object.assign(c.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});
+    const g=c.getContext('2d');g.scale(2,2);g.fillStyle=C[col];
+    const step=17;
+    for(let gy=0;gy<h+step;gy+=step)for(let gx=0;gx<w+step;gx+=step){
+      const px=gx+((gy/step)%2?step/2:0), d=Math.hypot(x+px-ax,y+gy-ay);
+      if(d>R)continue; const r=7.6*Math.pow(1-d/R,0.9)+0.8;
+      g.beginPath();g.arc(px,gy,Math.min(r,7.6),0,7);g.fill();}
+    s.insertBefore(c,s.children[1]);
+  });
+});
+</script>
+</body></html>
